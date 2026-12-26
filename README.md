@@ -14,6 +14,7 @@ I’m a BSc Software Engineering student at **Victoria University, Kampala**, wo
 - [Secure Law Firm Network](https://github.com/S-elijah/secure-law-firm-network) — a Cisco Packet Tracer lab covering VLANs, inter-VLAN routing, DHCP and device hardening.
 - [Nigel Law Firm Network Design](https://github.com/S-elijah/Nigel-law-firm-network-design) — a group network design for a three-floor law firm.
 - [AeroNet Dual-Fabric](https://github.com/S-elijah/AeroNet-Dual-Fabric) — an AFDX-inspired Cisco Packet Tracer lab using two parallel switch fabrics and VLAN-based virtual-link analogues. It demonstrates enterprise networking concepts, not AFDX hardware functions or aviation certification.
+- [Spotify Camp Nou Stadium Network](https://github.com/S-elijah/Spotify-CampNou-Stadium-Network) — a Cisco Packet Tracer stadium network simulation featuring redundant core switches, VLAN segmentation, HSRP, EtherChannel and centrally managed Wi-Fi.
 
 ## Learning next
 
