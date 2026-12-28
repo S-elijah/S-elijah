@@ -1,3 +1,5 @@
+![Elijah Senabulya profile banner](banner.png)
+
 # Hi, I’m Elijah 👋
 
 I’m a BSc Software Engineering student at **Victoria University, Kampala**, building toward a career in **network engineering and network automation**. I enjoy exploring how networks are designed, secured and managed, and how Python can help automate network tasks.
