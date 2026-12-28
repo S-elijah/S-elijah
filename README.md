@@ -1,15 +1,19 @@
 # Hi, I’m Elijah 👋
 
-I’m a BSc Software Engineering student at **Victoria University, Kampala**, working towards a career in **network engineering and network automation**. I enjoy exploring how networks are designed, secured and managed, and how Python can help automate network tasks.
+I’m a BSc Software Engineering student at **Victoria University, Kampala**, building toward a career in **network engineering and network automation**. I enjoy exploring how networks are designed, secured and managed, and how Python can help automate network tasks.
 
-## What I’m focusing on
+**Portfolio:** [elijah-senabulya-portfolio.vercel.app](https://elijah-senabulya-portfolio.vercel.app/)
 
-- Networking fundamentals, network design and security
+## What I’m working towards
+
+- Strong networking fundamentals, network design and security
 - Python for network automation
 - Linux and network infrastructure
-- Building practical labs and documenting what I learn
+- Practical labs with clear documentation of what I learn
 
-## Networking projects
+My preferred approach is to plan the topology and addressing, configure the lab, verify expected connectivity and restrictions, then document the result. I’m continuing to build these skills through hands-on work.
+
+## Selected networking projects
 
 - [Secure Law Firm Network](https://github.com/S-elijah/secure-law-firm-network) — a Cisco Packet Tracer lab covering VLANs, inter-VLAN routing, DHCP and device hardening.
 - [Nigel Law Firm Network Design](https://github.com/S-elijah/Nigel-law-firm-network-design) — a group network design for a three-floor law firm.
