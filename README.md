@@ -19,6 +19,7 @@ My preferred approach is to plan the topology and addressing, configure the lab,
 - [Nigel Law Firm Network Design](https://github.com/S-elijah/Nigel-law-firm-network-design) — a group network design for a three-floor law firm.
 - [AeroNet Dual-Fabric](https://github.com/S-elijah/AeroNet-Dual-Fabric) — an AFDX-inspired Cisco Packet Tracer lab using two parallel switch fabrics and VLAN-based virtual-link analogues. It demonstrates enterprise networking concepts, not AFDX hardware functions or aviation certification.
 - [Spotify Camp Nou Stadium Network](https://github.com/S-elijah/Spotify-CampNou-Stadium-Network) — a Cisco Packet Tracer stadium network simulation featuring redundant core switches, VLAN segmentation, HSRP, EtherChannel and centrally managed Wi-Fi.
+- [Uganda Nationwide Network Prototype](https://github.com/S-elijah/Uganda_Nationwide_Network_Project) — a Cisco Packet Tracer lab connecting simulated Kampala, Mbarara and Gulu LANs with OSPF, DHCP, a shared internal web server and a simulated ASA firewall; a learning prototype, not real nationwide infrastructure (repository currently private).
 
 ## Learning next
 
