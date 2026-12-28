@@ -1,4 +1,4 @@
-![Elijah Senabulya profile banner](banner.png)
+![Elijah Senabulya profile banner](banner.jpg)
 
 # Hi, I’m Elijah 👋
 
